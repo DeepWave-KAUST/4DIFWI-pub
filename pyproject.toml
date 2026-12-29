@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-name-here"
+authors = [
+    {name = "Muhammad Iqbal Khatami", email = "muhammadiqbal.khatami@kaust.edu.sa"},
+]
+description = "Short description here"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["inverse problems", "seismic"]
+license = {text = "BSD 3-Clause License"}
+classifiers = [
+        "Intended Audience :: Science/Research",
+        "Natural Language :: English",
+        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.9",
+        "Topic :: Scientific/Engineering :: Mathematics",
+    ]
+
+dynamic = ["version"]
+
+[tool.setuptools.packages]
+find = {}
