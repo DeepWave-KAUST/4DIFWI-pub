@@ -1,0 +1,54 @@
+name: 4DIFWI
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  - python=3.10
+
+  # PyTorch (CUDA 12.4 build)
+  - pytorch=2.4.0
+  - torchvision=0.19.0
+  - pytorch-cuda=12.4
+
+  # CUDA toolkit (nvcc compiler + dev libs, matched to pytorch-cuda version)
+  - cuda-toolkit=12.4
+  - cuda-nvcc=12.4
+  - mkl==2024.0
+
+  # Scientific Python
+  - numpy=1.23.5
+  - scipy
+  - pandas
+  - matplotlib
+  - numba
+
+  # Jupyter
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+
+  # Utilities
+  - pyyaml
+  - requests
+  - tqdm
+  - pip
+
+  - pip:
+      - deepwave==0.0.20
+      - pylops==2.0.0
+      - pyproximal==0.6.0
+      - pyvista==0.42.3
+      - segyio==1.9.11
+      - torchinfo==1.8.0
+      - torchmetrics==1.2.0
+      - zarr==2.16.1
+      - zfpy==1.0.0
+      - asciitree==0.3.3
+      - commentjson==0.9.0
+      - imageio==2.31.5
+      - numcodecs==0.12.1
+      - setuptools==70.3.0
